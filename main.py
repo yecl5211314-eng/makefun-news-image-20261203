@@ -3,6 +3,9 @@
 Writes the entry image (held in this repository as entry.png, composed by
 compose.py from the day's headlines) to /output/entry.png, byte for byte,
 so repeated runs always produce the identical file.
+
+The image itself is composed offline by compose.py from four illustrations
+generated from the day's reporting; this program only ships the result.
 """
 import os
 
